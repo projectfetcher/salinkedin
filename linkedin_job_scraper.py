@@ -664,14 +664,54 @@ def paraphrase_tagline(text: str) -> str:
         return clean
 
 # =============================================================================
-#  DUPLICATE TRACKER  (Algeria-style: extra columns, string-safe I/O)
+#  DUPLICATE TRACKER  (now also stores the FULL job details)
 # =============================================================================
 
-TRACKER_COLUMNS = [
-    "Job ID", "Job URL", "Job Title", "Company Name",
-    "Status", "Timestamp", "WP ID",
-    "Short Description", "Location", "Job Type", "Job Site URL",
+# Bookkeeping columns
+_TRACKER_META = ["Job ID", "Status", "Timestamp", "WP ID", "Job Site URL"]
+
+# The 22 standard job columns -> job-dict keys (same order as the Excel/Sheet)
+TRACKER_JOB_FIELDS = [
+    ("Job Title", "jobTitle"), ("Job Type", "jobType"),
+    ("Job Qualifications", "jobQualifications"), ("Job Experience", "jobExperience"),
+    ("Job Location", "jobLocation"), ("Job Field", "jobField"),
+    ("Date Posted", "datePosted"), ("Deadline", "deadline"),
+    ("Job Description", "jobDescription"), ("Application", "application"),
+    ("Company URL", "companyUrl"), ("Company Name", "companyName"),
+    ("Company Logo", "companyLogo"), ("Company Industry", "companyIndustry"),
+    ("Company Founded", "companyFounded"), ("Company Type", "companyType"),
+    ("Company Website", "companyWebsite"), ("Company Address", "companyAddress"),
+    ("Company Details", "companyDetails"), ("Job URL", "jobUrl"),
+    ("Estimated Deadline", "estimatedDeadline"), ("Salary Range", "salaryRange"),
 ]
+_TRACKER_URL_COLS = {"Application", "Company URL", "Company Logo",
+                     "Company Website", "Job URL"}
+
+# Extra audit columns (original, un-paraphrased text etc.)
+_TRACKER_EXTRA = [
+    ("Original Title", "originalTitle"),
+    ("Original Description", "originalDesc"),
+    ("Apply Method", "_apply_method"),
+    ("Language", "_lang"),
+]
+
+TRACKER_COLUMNS = (
+    _TRACKER_META
+    + [c for c, _ in TRACKER_JOB_FIELDS]
+    + [c for c, _ in _TRACKER_EXTRA]
+    + ["Short Description"]
+)
+
+def _job_to_tracker_fields(job: dict) -> dict:
+    """Map a scraped job dict to tracker columns. Descriptions are NOT truncated."""
+    out = {}
+    for col, key in TRACKER_JOB_FIELDS + _TRACKER_EXTRA:
+        val = job.get(key, "")
+        out[col] = sanitize_text(val, is_url=(col in _TRACKER_URL_COLS))
+    out["Short Description"] = make_short_description(job.get("jobDescription", ""))
+    if not out.get("Date Posted"):
+        out["Date Posted"] = datetime.now().strftime("%Y-%m-%d")
+    return out
 
 def _read_tracker() -> pd.DataFrame:
     """Read tracker as strings so mixed/new columns never cause dtype errors."""
@@ -679,6 +719,11 @@ def _read_tracker() -> pd.DataFrame:
     for col in TRACKER_COLUMNS:
         if col not in df.columns:
             df[col] = ""
+    # Migrate legacy columns from the old tracker layout
+    if "Location" in df.columns:
+        empty = df["Job Location"] == ""
+        df.loc[empty, "Job Location"] = df.loc[empty, "Location"]
+        df = df.drop(columns=["Location"])
     return df[TRACKER_COLUMNS + [c for c in df.columns if c not in TRACKER_COLUMNS]]
 
 def _init_tracker():
@@ -711,7 +756,8 @@ def _upsert_row(job_id: str, updates: dict):
         row["Timestamp"] = datetime.now().isoformat()
         row.update({k: ("" if v is None else str(v)) for k, v in updates.items() if k in row})
         df = pd.concat([df, pd.DataFrame([row])], ignore_index=True)
-    df.to_csv(PROCESSED_IDS_FILE, index=False)
+    # pandas quotes fields containing newlines/commas automatically
+    df.to_csv(PROCESSED_IDS_FILE, index=False, encoding="utf-8")
 
 def make_job_id(job_url: str, title: str = "", company: str = "", idx: int = 0) -> str:
     if job_url:
@@ -755,15 +801,15 @@ def mark_posted(job_id, wp_id, wp_url, job: dict | None = None):
         "Job Site URL": wp_url or "",
     }
     if job:
-        updates.update({
-            "Short Description": make_short_description(job.get("jobDescription", "")),
-            "Location":          sanitize_text(job.get("jobLocation", "")),
-            "Job Type":          _pretty_job_type(job.get("jobType", "")),
-        })
+        updates.update(_job_to_tracker_fields(job))      # full details
+        updates["Job Type"] = _pretty_job_type(job.get("jobType", ""))
     _upsert_row(job_id, updates)
 
-def mark_failed(job_id, reason):
-    _upsert_row(job_id, {"Status": f"failed|{reason}"})
+def mark_failed(job_id, reason, job: dict | None = None):
+    updates = {"Status": f"failed|{reason}"}
+    if job:
+        updates.update(_job_to_tracker_fields(job))      # keep details of failed jobs too
+    _upsert_row(job_id, updates)
 
 # ── Immediate tracker sync to the repo (GitHub Actions only) ────────────────
 # Without this, the CSV only reaches the repo after the whole run finishes.
@@ -3223,7 +3269,7 @@ def craw():
     print(f"  Logo priority : company-website logo > LinkedIn logo")
     print(f"  Company name  : LinkedIn page > job page > job-card > URL slug > website domain")
     print(f"  Email cleanup : known-TLD truncation (fixes '.comtak' style junk)")
-    print(f"  Tracker file  : {PROCESSED_IDS_FILE}")
+    print(f"  Tracker file  : {PROCESSED_IDS_FILE} (full job details + descriptions)")
     print(f"  NLP available : {'✅' if _NLP_AVAILABLE else '⚠️  no sentence-transformers / language-tool'}")
     print(f"  Started       : {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
     print(C_HEADER("=" * 72))
@@ -3277,7 +3323,7 @@ def craw():
                         append_job_csv(job)
                         push_tracker_now(f"Tracker: posted {job['_jobId']}")
                     else:
-                        mark_failed(job["_jobId"], "wp_post_failed")
+                        mark_failed(job["_jobId"], "wp_post_failed", job)
                         print(C_RED("  ❌ WordPress post failed"))
                         push_tracker_now(f"Tracker: failed {job['_jobId']}")
             else:
