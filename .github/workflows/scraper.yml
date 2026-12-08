@@ -49,6 +49,7 @@ jobs:
         with:
           name: jobs-output-${{ github.run_id }}
           path: |
+            jobs.csv
             jobs_output.xlsx
             processed_jobs_saudi_arabia.csv
           retention-days: 7
