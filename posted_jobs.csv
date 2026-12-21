@@ -1,4 +1,63 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Python Developer,Full-time,,,الرياض السعودية,Information Technology,2026-11-29,2027-03-21,"About the job Please read the job description carefully and ensure your CV is fully updated Position: Python (Ruby on Rails)Developer Location: On-site – Riyadh, Saudi Arabia Nationality: Saudi Nationals Only Job Type: Full-time Start Date: As soon as possible Working Days: Sunday to Thursday About the Role We are looking for Python (Ruby on Rails) Developer with strong engineering fundamentals and a passion for building scalable, reliable, and high-performance backend systems. The ideal candidate is a proactive problem solver who learns quickly, takes ownership, and enjoys tackling complex technical challenges. Key Responsibilities.
+
+• Develop and maintain scalable backend services and APIs using Ruby on Rails.
+
+• Build and improve microservices and event-driven applications.
+
+• Optimize database performance and application scalability.
+
+• Investigate production issues and implement long-term solutions.
+
+• Improve system reliability, monitoring, and fault tolerance.
+
+• Contribute to architectural decisions and engineering best practices. Required Qualifications
+
+• Hands-on experience developing production applications using Ruby on Rails.
+
+• Strong understanding of backend engineering and distributed systems.
+
+• Practical experience with message queues and event-driven architecture.
+
+• Understanding of concurrency, backpressure, and fault tolerance.
+
+• Experience troubleshooting complex production issues.
+
+• Strong knowledge of databases, APIs, and software design principles. Preferred Qualifications
+
+• Experience with Postgre SQL, Redis, and Rabbit MQ.
+
+• Familiarity with Elasticsearch and search optimization.
+
+• Exposure to Kubernetes, cloud platforms, and CI/CD pipelines.
+
+• Familiarity with monitoring and observability tools. What We’re Looking For
+
+• Strong analytical thinking and problem-solving abilities.
+
+• The ability to quickly understand existing codebases and complex systems.
+
+• A proactive mindset with a strong sense of ownership and accountability.
+
+• Independent thinking and evidence-based technical decision-making.
+
+• The ability to deliver quickly while maintaining quality and reliability.",https://www.fekra-egy.com/careers,https://eg.linkedin.com/company/fekra-egy,Fekra Technologies,https://media.licdn.com/dms/image/v2/C4E0BAQHi412fmYC6kw/company-logo_200_200/company-logo_200_200/0/1630626768394?e=2147483647&v=beta&t=ybBA3YZ57ts311D3fiPtm-FQkZvjmliOTlEsQOk3glU,,,,https://www.fekra-egy.com,,"Fekra Technologies is a trusted outsourcing and custom software development partner, delivering secure, high-quality solutions across desktop, web, and mobile platforms. We specialize in cloud computing, DevOps, QA, UI/UX, and scalable team augmentation.
+
+We are proud to be Egypt’s 1st ISTQB Platinum Partner, and SOC 2 Type 2, ISO 9001, ISO 27001, and GDPR certified, ensuring global standards in security and quality.
+
+With a proven track record of serving enterprises and startups across EMEA and North America, our mission is to deliver world-class talent and cost-effective software solutions — fast and reliably.
+
+We serve key industries, including:
+
+* Financial Services (Banking, Insurance, Clearing)
+* Telecom
+* Energy & Utilities
+* Healthcare
+* Education & NGOs
+
+Vision: Expanding into Saudi Arabia and Europe, empowering businesses with high-performance technology teams, delivered in days — not weeks.",https://sa.linkedin.com/jobs/view/python-developer-at-fekra-technologies-4502154020,2027-03-21,"١٨٠٬٠٠٠٫٠٠ ر.س.
+ -
+ ٨٥٠٬٠٠٠٫٠٠ ر.س."
 Data & AI,Full-time,Master's Degree,3 - 5 Years,الرياض السعودية,Information Technology,2026-12-14,2027-03-21,"Job Overview We are looking for a Data & AI to support data management, data engineering, analytics, and AI initiatives. The role involves collecting, processing, and integrating data from various sources, ensuring data quality and governance, developing analytical dashboards, and supporting AI and machine learning model development to generate business value and support decision-making. Key Responsibilities Collect, clean, integrate, and transform data from internal and external sources into usable formats, supporting ETL processes and data warehouse development. Support the design and development of data models and data warehouse structures, including technical and functional documentation. Manage and maintain operational, master, reference, and metadata to ensure data accuracy, consistency, and availability across systems. Monitor data quality, identify errors and inconsistencies, and recommend improvements to data quality rules and processes. Implement data governance policies and procedures, coordinating with relevant stakeholders on data classification, data sharing, data protection, and regulatory compliance. Develop and maintain dashboards, analytical reports, and visualizations to provide accurate and up-to-date insights for decision-making. Analyze datasets to identify trends, opportunities, and business challenges, presenting findings and actionable insights to relevant stakeholders. Support the identification and analysis of business use cases focused on generating organizational value, such as revenue growth and cost optimization. Support AI and machine learning model development, including data preparation for training and testing, and assisting in selecting suitable algorithms for prediction and classification tasks. Evaluate preliminary AI model performance using relevant metrics such as accuracy and recall, and identify areas for improvement. Qualifications & Requirements Bachelor's degree in Information Technology, Computer Science, Business Administration, or a related field. Minimum of 3 years of relevant experience in data management, data analytics, data engineering, or AI-related fields.",http://tamkeentech.sa/careers,https://sa.linkedin.com/company/tamkeen-technologies,Tamkeen Technologies,https://media.licdn.com/dms/image/v2/D4E0BAQGsIAm6oCQhQA/company-logo_200_200/B4EZktynVLGUAM-/0/1757409869410?e=2147483647&v=beta&t=N00pXt0ijEBQwNdYDL5-baXlUl0OLy6nBVQLwtubo6U,,,,http://tamkeentech.sa,7Nò42ÆdR,"تأسست تمكين للتقنيات في عام 2013 برؤية طموحة في أن تكون الشريك المفضل لتقنية المعلومات لدى القطاع الحكومي وهي شركة تقنية شبه حكومية تم انشائها وتطويرها من قبل نخبة سعودية موهوبة ومؤهلة. 
 تم تصميم حلولنا التقنية المبتكرة لتمكين تحول أعمال القطاع الحكومي رقميًا من خلال تبني التقنيات الرائدة والاستفادة من شراكاتنا الاستراتيجية بما يتوافق مع رؤية 2030. كما صممت خدماتنا لتناسب احتياجات عملائنا من خلال عدد من نماذج العمل المبتكرة بهدف ضمان الاستدامة الذاتية للخدمات وتحسين الأداء والكفاءة لشركائنا
 أيضا في عملنا، نركز على استقطاب أفضل المواهب السعودية في المجالات التقنية، تبني أحدث التقنيات العالمية الرائدة للسوق المحلي والاستفادة من الشراكات الاستراتيجية مع شركائنا التقنيين لمساعدة عملائنا على تحقيق أهدافهم
@@ -4060,14 +4119,3 @@ We have successfully established ourselves as a key player in the Saudi Arabian 
 
 As a creative and trusted partner, we strive to weave safety, sustainability, and shared progress together. Through collaboration, innovation, and a commitment to excellence.
 Phone: 01 02 03 04 05 06",https://sa.linkedin.com/jobs/view/ut-technician-riyadh-at-cpv-arabia-4502114698,2027-03-19,
-Reservations Agent,Full-time,,,الشرقية الخبر السعودية,Administration & Operations,2026-12-17,2027-03-19,"Department: Revenue & Reservations Location: Saudi Arabia - Al Khobar Description SCOPEThe incumbent of this position is responsible to materialize the maximum number of requests and reservations. OVERALL OBJECTIVESThe job of Reservations Agentis executed satisfactorily when: Kempinski Reservation standards are implemented and complied to. All relevant data is entered and maintained in the systems in a timely and accurate manner Data is reviewed on an ongoing basis. COMPETENCIES: Competencies needed to fill the position: Detail orientated Good communicator Good listening skills Demonstrate energy and enthusiasm Ability to investigate systems malfunctions or user-input errors Ability to work under pressure COMPETENCIES: Competencies needed to fill the position: Detail orientated Good communicator Good listening skills Demonstrate energy and enthusiasm Ability to investigate systems malfunctions or user-input errors Ability to work under pressure TECHNICAL COMPETENCIES: Computer literacy adapted to the field of training: Good Keyboard skills and proven working knowledge of Microsoft Office to include MSWord, MSExcel and PMS, Opera INDIVIDUAL CHARACTERISTICS: To fill this position the candidate must identify with the Kempinski core values, in addition they should be especially: People Oriented Passionate for European luxury Entrepreneurial Straightforward Results Driven Proactive Competitive OTHER SKILLS: Depending on region and property. Key Responsibilities Key Responsibilities Review daily reservation accuracy, rate compliance from segment and source, system close-out when necessary and rate availability. Ensure clients’ satisfaction and adherence to Kempinski service standards. Follow internal credit policy. Follow up on lost business and bring information about them to the knowledge of the department superiors. Spot-check reservations made the previous day and check all VIP arrivals. Test calls LQA / IFH results > 85%. Follow the internal up-sell programme for Reservations department. Perform any other duties as assigned to them by management.",https://kempinski.com/careers,https://de.linkedin.com/company/kempinski-hotels,Kempinski Hotels,https://www.kempinski.com/images/kempinski-logo.svg,Hospitality & Tourism,,,https://kempinski.com/,,"Hotelier since 1897
-
-Kempinski Hotels has long reflected the finest traditions of European hospitality. Today, as ever, Kempinski is synonymous with distinctive luxury.
-
-Located in many of the world's most well-known cities and resorts, the Kempinski collection includes hotels in a grand manner, pace-setting modern establishments and older hotels of individual charm. All blend gracefully into their surroundings and offer luxurious accommodations, superb cuisine and unrivalled facilities - complemented by impeccable service.
-
-For leisure and business guests alike, the name Kempinski has long been synonymous with style, mobility and efficiency. Put simply, they are the first choice for the discerning individual.
-
-In addition to operating many of the finest city hotels in the world, Kempinski is a name that can now be found in many exciting resort locations, each combining local flair and ambience with the international standards of service and luxury that Kempinski guests have come to expect.
-
-To see all the different Kempinski jobs and apply, please go to https://careers.kempinski.com",https://sa.linkedin.com/jobs/view/reservations-agent-at-kempinski-hotels-4502003965,2027-03-19,
