@@ -1,4 +1,87 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Team Lead - Linux Systems and Infrastructure,Full-time,Bachelor's Degree,,الرياض السعودية,Outsourcing and Offshoring Consulting,2026-12-15,2027-03-22,"Who We Are: Novelus Team is a group of innovative people, excessively focused on accelerating technology deployment. Our most important asset is our employees, which is why we focus on providing a progressive, vibrant and empowering culture. Why Novelus: This is a great opportunity to be part of a company with record growth. Novelus employees enjoy a comprehensive set of benefits, including but not limited to:
+
+• Friendly and collaborative work environment
+
+• Personal and professional growth opportunities
+
+• Exposure to dynamic projects and the latest technologies Who We're Looking For: We are looking for a Linux Systems and Infrastructure Team Lead with strong expertise in Red Hat Enterprise Linux (RHEL), enterprise storage, virtualization / containers, and backup technologies tomaintain daily operation tasks to serve one of the leading telecommunication companies in Saudi Arabia based. What You'll Do:
+
+• Coaching, and lead the team and motivate them to achieve goal in target time.
+
+• Manage the second level support team to perform and maintain large infrastructure for incidents/change requests in an enterprise production and non-production environment.
+
+• Plan the team onsite/on call schedule, mange the team members.
+
+• Respond and provide day-to-day support to carry out the customer incidents or tasks, report and escalate to the next L 3 Support those complex issues whenever it needed, and keep following up until closure.
+
+• Provide support to meet predefined customer SLA, achieve KPI and avoid any breach or violation as it possible.
+
+• Proactively detect problems and conduct diagnostics to deliver quality service and infrastructure operations.
+
+• Demonstrate ability to perform root cause analysis and develop corrective action plans.
+
+• Continuously identify and document lessons learnt, known errors, RCA, preventive actions, and operational knowledge for improved services.
+
+• Report weekly challenges and achievement to the direct manager.
+
+• Take part in vulnerability assessment over production servers, and apply security hot fixes.
+
+• Ensure systems backed up in a way that meets the business’s recovery point objectives (RPO).
+
+• Maintain and manage TPAM system in order to control authentication and session access while connecting Linux | Windows production servers,
+
+• Identify opportunities for automation and operational improvements using scripting and AI technologies.
+
+• Collaborate with other members of the technology team and 3 rd parties used in IT projects. Main technologies to be used:
+
+• Red Hat Enterprise Linux (RHEL)
+
+• Enterprise Storage systems (v SAN, Net App, and Huawei Ocean Stor)
+
+• Virtualization (VMWARE/Nutanix)
+
+• Open Shift and Containers (Kube Virt)
+
+• Backup system (IBM Spectrum, and Ocean Protect)
+
+• Automation Scripting (Ansible, Bash, and Python)What You'll Need:
+
+• Bachelor's degree in Computer Science, Software Engineering, or Information Technology.
+
+• Min 7 yearsof relevant Operations experience, supporting a heterogeneous server environment.
+
+• Strong hands-on experience in Red Hat Enterprise Linux (RHEL) administration and troubleshooting.
+
+• Solid experience with enterprise storage, including VMware v SAN, Net App, and Huawei Ocean Stor.
+
+• Strong knowledge of backup and archiving solutions, preferably Huawei Ocean Protect.
+
+• Practical experience with virtualization technologies, including VMware, and Nutanix.
+
+• Hands-on experience administering Red Hat Open Shift (4. x) clusters, including upgrades, operators, networking, and persistent storage.
+
+• Experience in OS patching, cloning, migration, upgrades, HA, DR, and failover operations.
+
+• Good knowledge of scripting, automation, and AI-assisted operational tools.
+
+• Experience in Cisco and HPE server hardware administration and management.
+
+• Knowledge of ITIL processes, incident management, and operational support procedures.
+
+• Previous experience supervising or managing an L 2 support team.
+
+• Strong troubleshooting, analytical, and problem-solving skills.
+
+• RHCSA, RHCE, Red Hat Certified Open Shift Administrator or equivalent are preferred.
+
+• ITIL certifications is preferred.",http://www.novelus.com,https://www.linkedin.com/company/novelusgroup,Novelus,https://media.licdn.com/dms/image/v2/C4E0BAQFxE4Ymd6ByDg/company-logo_200_200/company-logo_200_200/0/1674053124472/novelusgroup_logo?e=2147483647&v=beta&t=mY5vGteUkoTNAaDjSPqQ48qO7DAIHWNswg1DFQmRat8,Outsourcing and Offshoring Consulting,2015,Privately Held,http://www.novelus.com,,"At Novelus, we connect global talent with business ambition.
+
+We help organizations scale by providing top-tier tech talent and end-to-end HR support.
+
+Our 1,000+ experts support clients across the Americas, Europe, and the Middle East, adapting to each client’s unique goals, timelines, and culture.
+
+From tech outsourcing to HR partnership, we deliver tailored solutions that help businesses grow, strengthen their teams, and turn strategy into action.",https://sa.linkedin.com/jobs/view/team-lead-linux-systems-and-infrastructure-at-novelus-4504565830,2027-03-22,
 Product Manager,Full-time,Bachelor's Degree,3 - 5 Years,الشرقية الدمام السعودية,Information Technology,2026-12-01,2027-03-22,"Position Details: Job Title: Product Manager Department: Product Location: Dammam, Saudi Arabia Expected Joining Date: ASAPJob Description & Key Responsibilities: The Product Manager will be responsible for driving seller activation, engagement, retention, and commercial growth across our platform. Key duties include: Defining product vision, strategy, objectives, and roadmap. Conducting customer research, market analysis, and competitor analysis. Gathering, evaluating, and prioritizing customer and business requirements into clear user stories and acceptance criteria. Collaborating with engineering, UX/UI, QA, marketing, sales, and customer support teams. Managing product backlogs based on customer impact, business value, and technical feasibility. Monitoring performance metrics (adoption, engagement, conversion, retention, and customer satisfaction). Coordinating product launches, including positioning, documentation, training, and go-to-market activities. Communicating product plans, risks, and results to stakeholders and leadership. Identifying opportunities to enhance existing products and build new features. Job Requirements Bachelor's degree in Computer Science, Software Engineering or a related field 3–5 years of experience in software, tech or product roles Fintech or B 2 B experience is a plus Technical skills in Python, Java Script/Type Script, SQL, APIs, AWS and CI/CDExperience with Agile/Scrum, roadmapping and writing requirements (PRDs/BRDs)Strong analytical and problem-solving skills Able to work across teams and manage stakeholders Fluent in Arabic and English.",https://fina.ai,https://sa.linkedin.com/company/joinfina,Fina,https://media.licdn.com/dms/image/v2/D560BAQEBg3p0hQ6QaA/company-logo_200_200/B56aHFG5mDHsAE-/0/1794308283046/joinfina_logo?e=2147483647&v=beta&t=gpH835D3gFdvhNMQP7k_kiNDpYCay2U53OJHBQYUgwg,,,,https://fina.ai,,"Every small business runs on momentum. But when liquidity stalls, growth stalls. Fina exists to keep merchants moving forward.
 
 We turn “no” into now with instant, shariah-compliant liquidity built into everyday business workflows. It’s capital that respects how merchants actually operate—fast approvals, flexible terms, and zero interest.
@@ -3969,8 +4052,3 @@ Steward,Full-time,Master's Degree,,السعودية,Hospitality,2026-12-15,2027-
 Active Documentation Section Manager,Full-time,Master's Degree,6 - 10 Years,الرياض الرياض السعودية,Administration & Operations,2026-12-07,2027-03-19,"Purpose of Job The job holder is responsible for managing the Active Documentation function including development of policies, procedures, guidelines, classification and indexing plans, and management of filing, retrieval, security, accessibility, scanning, uploading, distribution, and system administration in line with NCAR regulations. Job Resposiblites Job Details Strategy and Planning Contribute to the development of Documentation & Administration business plan ensuring alignment with ZATCA strategy Develop the operational plan for Active Documentation in line with Documentation & Administration business plan and Finance and Administration strategic plan Implement plans and provide input to enable achievement of Active Documentation goals that support ZATCA’s overall strategic plans Budget Management Discuss Active & Temporary Documentation budgeting requirements with top management and provide input to the budgeting process Ensure effective utilization of Active Documentation budget, and report accurately on progress made and challenges encountered Investigate and propose implementing initiatives that result in positive financial impact for Active Documentation and mitigates financial and operational risks Active Documentation Planning Keep abreast the latest regulations related to active and temporary documentation and archiving issued by the National Center for Archives and Records (NCAR)Develop ZATCA active and temporary documentation and archiving framework, guidelines, policies, and procedures and ensure proper communication and training to employees Develop and update classification, indexing and coding plans to effectively organize archives Devise mitigation plans to safeguard and maintain preserved active and temporary documentation in case of incidents, damages, or deterioration Active Documentation Operations Manage filing of active and temporary documentation in line with policies and procedures to ensure availability Facilitate retrieval of data needed from active and temporary documents Ensure active and temporary organizational documents go through a documented and approved review-and-approval process before being stored and internal controls are in place and are functional effectively Ensure the security, accessibility, and proper distribution of active and temporary organizational documents Manage the electronic documentation system and ensure that all received /sent active and temporary documents are scanned and uploaded in line with archiving policies, procedures Monitor the adherence of employees and all stakeholders to the active and temporary documentation and archiving guidelines, policies and procedures and implement improvement/ corrective actions if needed People Management Participate in the identification and recruitment of key talent Guide, mentor and support direct reports in order to execute duties according to set policies and processes Develop individual performance objectives, provide necessary support, evaluate/appraise team and provide regular feedback on performance Establish a high-performance working environment and promote ZATCA values Communication and Contacs Education Bachelor’s degree in Archives and Records Management or equivalent is required Master’s degree in Archives and Records Management or equivalent is preferred Experience An optimal of 8 years of relevant experience, with a preferred 3 years of experience in managerial level Competencies General Administration - Advanced Organization and Planning - Advanced Information Systems Knowledge - Advanced Events Management - Proficient Vendor Management - Proficient Professionalism - Proficient Collaboration and Communication - Developing Results Oriented - Proficient Customer Focus - Proficient Enablement of Change and Innovation - Developing Leading by Example - Developing Strategic Thinking - Developing Operational Excellence - Developing Develop Teams - Developing.",http://www.zatca.gov.sa,https://sa.linkedin.com/company/zatcasa,هيئة الزكاة والضريبة والجمارك,https://media.licdn.com/dms/image/v2/C4D0BAQF0a4hgBfxP3w/company-logo_200_200/company-logo_200_200/0/1677399416809/zatca_sa_logo?e=2147483647&v=beta&t=bkaVR9Jze3z7Lh1D_1EVRLpNwhzfqMToqEnlLmgaOQc,,,,http://www.zatca.gov.sa,,"A new phase of a prosperous Saudi economy represented by the highest levels of integration of the Zakat, Tax, and Customs sectors to make Saudi Arabia a highly competitive international logistic hub and the ideal environment for attracting international business investment.
 
 مرحلة جديدة في مسيرة الزكاة والضريبة والجمارك لتكون المملكة مركزًا لوجستيًا عالميًا وذات تنافسية عالية عبر خلق تكامل جديد بين القطاعات الزكوية والضريبية والجمركية؛ تسهيلاً لممارسة الأعمال وحمايةً للأمن الوطني لاقتصاد مزدهر",https://sa.linkedin.com/jobs/view/active-documentation-section-manager-at-zakat-tax-and-customs-authority-4500781063,2027-03-19,
-Junior Mechanical Engineer(Saudi National),Full-time,Bachelor's Degree,1 - 2 Years,الرياض الرياض السعودية,Civil Engineering,2026-12-11,2027-03-19,"In a world of possibilities, pursue one with endless opportunities. Imagine Next! At Parsons, you can imagine a career where you thrive, work with exceptional people, and be yourself. Guided by our leadership vision of valuing people, embracing agility, and fostering growth, we cultivate an innovative culture that empowers you to achieve your full potential. Unleash your talent and redefine what’s possible. Job Description Parsons is looking for an amazingly talented Junior Mechanical Engineer(Saudi National)–MEP (HVAC/Plumbing/Fire Fighting)to join our team! In this role you will support the delivery of building and infrastructure projects by overseeing mechanical works on site, coordinating with multidisciplinary teams, and ensuring all mechanical systems are executed in accordance with project specifications, safety standards, and schedule requirements. What You'll Be Doing Supporting the installation, testing, and commissioning of HVAC, plumbing, and fire fighting systems on construction sites. Coordinating with civil and electrical disciplines to identify and resolve clashes and interface issues. Reviewing mechanical shop drawings and ensuring compliance with approved designs, project specifications, and applicable standards. Monitoring subcontractors’ progress, quality of work, and adherence to safety requirements and project schedules. Supporting inspections, system testing, commissioning activities, and closure of snag lists. Preparing and updating site reports, tracking work progress, and participating in coordination meetings with stakeholders. Assisting in quality assurance activities to maintain high standards of mechanical works execution. What Required Skills You'll Bring 2-3 years experience Bachelor’s degree in Mechanical Engineering or equivalent. Experience in construction projects involving HVAC, plumbing, and fire fighting systems. Knowledge of site supervision practices and mechanical installation methodologies. Ability to read, review, and interpret mechanical shop drawings. Proficiency in Auto CAD (Mechanical) and Microsoft Office applications. Strong coordination skills with multidisciplinary teams (civil, electrical, subcontractors). Solid understanding of safety standards and quality requirements on construction sites. Effective communication and teamwork skills, with the ability to work in a fast-paced project environment. What Desired Skills You'll Bring Project Management Professional (PMP) certification or equivalent project management training. Experience with inspections, testing procedures, and commissioning of mechanical systems. Familiarity with motors and motor control circuits, HVAC and plumbing design concepts, and fire fighting systems. Previous internship or site-based experience supporting mechanical activities on construction projects. Ability to prepare technical reports and progress documentation in both Arabic and English. Intermediate English language proficiency, with native fluency in Arabic considered an advantage for projects in Saudi Arabia. Parsons equally employs representation at all job levels no matter the race, color, religion, sex (including pregnancy), national origin, age, disability or genetic information. We truly invest and care about our employee’s wellbeing and provide endless growth opportunities as the sky is the limit, so aim for the stars! Imagine next and join the Parsons quest—APPLY TODAY! Parsons is aware of fraudulent recruitment practices. To learn more about recruitment fraud and how to report it, please refer to https://www. parsons. com/fraudulent-recruitment/.",http://www.parsons.com/careers,https://www.linkedin.com/company/parsons,Parsons Corporation,https://cdn.prod.website-files.com/66c76ace9b42ce7698eff266/66db1203b27c57719ca2dc07_parsons.svg,Civil Engineering,,Public Company,http://www.parsons.com,"Chantilly, Virginia","Founded in 1944, Parsons Corporation, a digitally enabled solutions provider, is focused on creating the future of the defense, intelligence, and critical infrastructure markets. From Earth to outer space, we deliver tomorrow’s solutions today. Equipped with the capabilities required to take on any defense, intelligence, or critical infrastructure challenge, our agile, innovative, and disruptive approach enables us to deliver solutions at the speed of relevance.
-
-Our people are our greatest asset. We strive to be an employer of choice that engages employees in the community and creates rewarding career paths to cultivate a resilient workforce that is ready for the future. WeAreParsons
-
-Disclaimer: Parsons is aware of recruitment scams where individuals posing as Parsons representatives offer fraudulent job opportunities to steal personal information or solicit money. To avoid these scams, remember that Parsons will never ask for money or sensitive personal details, and all legitimate job openings are listed on https://jobs.parsons.com/; report any suspicious activity to local law enforcement or security@parsons.com.",https://sa.linkedin.com/jobs/view/junior-mechanical-engineer-saudi-national-at-parsons-corporation-4503497000,2027-03-19,
